@@ -1,0 +1,28 @@
+name: laba10
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Видалив звідси assets, тут їм не місце
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+# Цей розділ знаходиться в кінці файлу
+flutter:
+  uses-material-design: true
+
+  # Ось сюди треба додати assets. Зверніть увагу на відступи (2 пробіли)
+  assets:
+    - assets/robot.png
